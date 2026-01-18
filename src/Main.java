@@ -4,7 +4,17 @@ import java.util.List;
 
 public class Main {
 
+
     public static void main(String[] args) {
+
+
+            AthleteDAO.addAthlete();
+            AthleteDAO.getAthletes();
+            AthleteDAO.updateExperience();
+            AthleteDAO.deleteAthlete();
+
+
+
 
         Sport sport = new Sport("Water Polo", "Team sport", 11);
 
@@ -45,5 +55,12 @@ public class Main {
         athletes.stream()
                 .filter(a -> a.getFullname().equalsIgnoreCase("Islam Bazarbai"))
                 .forEach(System.out::println);
+
+
     }
+
+
 }
+
+
+
